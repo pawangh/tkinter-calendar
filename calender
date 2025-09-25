@@ -1,0 +1,25 @@
+import tkinter
+import calendar
+screen = tkinter.Tk()
+screen.geometry("400x400")
+screen.config(bg="blue")
+def calander():
+   qwerty=int(input.get())
+   screen2 = tkinter.Tk()
+   screen2.title("celender")
+   screen.geometry("500x700")
+   textarea=tkinter.Text(screen2)
+   calanadatext=calendar.calendar(qwerty)
+   textarea.insert(tkinter.END,calanadatext)
+   textarea.pack()
+screen.title("baldi basics 2")
+lable=tkinter.Label(screen,text="calendar")
+lable.pack()
+lable2=tkinter.Label(screen,text="enter year")
+lable2.pack()
+input=tkinter.Entry(screen)
+input.pack()
+button=tkinter.Button(screen,text="go",bg="green",command=calander)
+button.pack()
+
+screen.mainloop()
